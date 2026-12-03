@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lavender_primary">#7469B6</color>
+    <color name="lavender_mid">#AD88C6</color>
+    <color name="lavender_light">#E1AFD1</color>
+    <color name="lavender_bg">#FFF8F9</color>
+</resources>

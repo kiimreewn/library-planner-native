@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LibraryPlanner" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/lavender_primary</item>
+        <item name="colorPrimaryDark">@color/lavender_primary</item>
+        <item name="colorAccent">@color/lavender_mid</item>
+        <item name="android:statusBarColor">@color/lavender_primary</item>
+        <item name="android:navigationBarColor">@color/lavender_bg</item>
+        <item name="android:windowBackground">@color/lavender_bg</item>
+    </style>
+</resources>

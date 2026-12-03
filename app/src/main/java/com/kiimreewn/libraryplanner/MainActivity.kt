@@ -59,7 +59,7 @@ class MainActivity : AppCompatActivity() {
                 webView.evaluateJavascript(
                     "(function(){ if (window.closeOpenModals && window.closeOpenModals()) return 'closed'; return 'none'; })();"
                 ) { result ->
-                    if (result != ""closed"") {
+                    if (result != "\"closed\"") {
                         finish()
                     }
                 }

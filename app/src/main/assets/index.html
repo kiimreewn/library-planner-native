@@ -778,6 +778,10 @@
       </div>
 
       <div class="header-actions">
+        <button class="btn btn-ghost" onclick="openWebSync()">
+          <span>웹 조회</span>
+        </button>
+
         <button class="btn btn-ghost" onclick="openLibraryApp()">
           <span>mY-Seat 2</span>
           <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
@@ -1175,6 +1179,13 @@
     function openBattery() {
       if (hasAndroid) AndroidBridge.openBatterySettings();
     }
+    function openWebSync() {
+      if (hasAndroid && AndroidBridge.openWebSync) {
+        AndroidBridge.openWebSync();
+      } else {
+        showToast('안드로이드 앱에서 도서관 웹 예약 조회 창이 열립니다.');
+      }
+    }
     function sendTestNow() {
       if (hasAndroid) {
         AndroidBridge.sendTestNotificationNow();
@@ -1314,6 +1325,7 @@
         }
       }
 
+      // 상태가 바뀌면 캘린더 블록 색상도 즉시 갱신
       const stateKey = urgentTarget ? urgentTarget.booking.id : 'none';
       if (stateKey !== lastUrgentStateKey) {
         lastUrgentStateKey = stateKey;
